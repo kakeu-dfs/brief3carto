@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 260" role="img" aria-labelledby="title desc">
+  <title id="title">CartoDrone</title>
+  <desc id="desc">Logo représentant un drone au-dessus de courbes topographiques et d'une coupe pédologique.</desc>
+  <defs>
+    <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D9A15B"/>
+      <stop offset="1" stop-color="#A96B37"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(24 18)">
+    <rect x="4" y="4" width="220" height="220" rx="48" fill="#F3F8F7"/>
+    <path d="M31 139c24-24 46-24 68 0s45 24 68 0 36-24 48-12" fill="none" stroke="#159C91" stroke-width="6" stroke-linecap="round"/>
+    <path d="M26 156c27-20 51-20 75 0s47 20 71 0 36-20 47-11" fill="none" stroke="#49B9A7" stroke-width="5" stroke-linecap="round"/>
+    <path d="M31 174c24-16 47-16 70 0s47 16 70 0 36-16 47-9" fill="none" stroke="#8AD1C2" stroke-width="4" stroke-linecap="round"/>
+    <path d="M35 187h167v21H35z" fill="url(#soil)"/>
+    <path d="M35 196h167M35 203h167" stroke="#F3D5A7" stroke-opacity=".72" stroke-width="2"/>
+    <path d="M91 181v27m0-16 12-7m-12 15-10 7" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="91" cy="179" r="4" fill="#FFFFFF"/>
+    <g fill="none" stroke="#16354B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M75 61 48 48M137 61l27-13M75 73 48 86M137 73l27 13"/>
+      <path d="M78 67c0-8 7-14 16-14h24c9 0 16 6 16 14v7c0 8-7 14-16 14H94c-9 0-16-6-16-14z" fill="#FFFFFF"/>
+      <path d="M105 83v12"/>
+    </g>
+    <g fill="#159C91" stroke="#16354B" stroke-width="4">
+      <ellipse cx="42" cy="45" rx="16" ry="5"/><ellipse cx="170" cy="45" rx="16" ry="5"/>
+      <ellipse cx="42" cy="89" rx="16" ry="5"/><ellipse cx="170" cy="89" rx="16" ry="5"/>
+    </g>
+    <circle cx="106" cy="67" r="5" fill="#D9A15B"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="286" y="126" font-size="72" font-weight="700" letter-spacing="-2" fill="#16354B">Carto<tspan fill="#159C91">Drone</tspan></text>
+    <path d="M291 151h79" stroke="#D9A15B" stroke-width="5" stroke-linecap="round"/>
+    <text x="291" y="184" font-size="20" font-weight="600" letter-spacing="1.25" fill="#527080">CARTOGRAPHIE PAR DRONE</text>
+    <text x="291" y="214" font-size="17" letter-spacing=".55" fill="#71848C">Fosse pédologique · Analyse de sol</text>
+  </g>
+</svg>
