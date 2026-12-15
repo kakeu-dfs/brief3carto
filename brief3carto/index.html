@@ -15,8 +15,8 @@
 <body>
   <header>
      <a class="logo" href="index.html"><span class="logo-carto">Carto</span><span class="logo-drone">Drone</span></a>
-         <button class="menu-bouton" type="button" aria-expanded="false" aria-controls="menu-principal">Menu</button>
-    <nav id="Menu principal" aria-label="Menu principal">
+         <button class="menuBouton" type="button" aria-expanded="false" aria-controls="menurincipal">Menu</button>
+    <nav id="menuPrincipal" aria-label="menuPrincipal">
       <ul>
         <li><a href="index.html" aria-current="page">Accueil</a></li>
         <li><a href="pages/cartographie.html">Cartographie</a></li>
@@ -31,8 +31,8 @@
 
   <main>
 
-<section class="bodi1 aria-labelledby="titre-principal">
-      <div class="hero-texte">
+<section class="bodi1" aria-labelledby="titre-principal">
+      <div class="bodi1texte">
         <p class="accroche">Quand la technologie communique avec les plantes</p>
         <h1 id="titre-principal">Des cultures adaptées aux sols, des parcelles bien identifiées et des informations pédologiques disponibles</h1>
         <p class="intro">
@@ -46,23 +46,31 @@
 
       <ul class="cartes">
         <li class="carte">
-          <img src="images/carte.png">
+          <div id="tete">
+          <img src="https://cdn-icons-png.flaticon.com/128/90/90830.png" loading="lazy" alt="carte " title="carte " width="40" height="40">
           <h3>Cartographie</h3>
+          </div>
           <p>Analyse aérienne des parcelles par drone pour identifier les zones de variabilité et optimiser les interventions agricoles.</p>
         </li>
         <li class="carte">
-          <img src="images/geologie.png">
+          <div id="tete">
+          <img src="https://cdn-icons-png.flaticon.com/128/15316/15316310.png" loading="lazy" alt="géologie " title="géologie " width="40" height="40">
           <h3>Fosse pédologique</h3>
+          </div>
           <p>Observation des horizons du sol afin de comprendre sa structure, sa profondeur et ses contraintes.</p>
         </li>
         <li class="carte">
-          <img src="images/atterrir.png"> 
+          <div id="tete">
+          <img src="https://cdn-icons-png.flaticon.com/128/9154/9154105.png" loading="lazy" alt="analyse du sol " title="analyse du sol " width="40" height="40"> 
           <h3>Analyses du sol</h3>
+          </div>
           <p>Étude des propriétés chimiques et physiques du sol : pH, matière organique, azote, phosphore et potassium.</p>
         </li>
         <li class="carte">
-          <img src="images/acceptable.png">
+          <div id="tete">
+          <img src="https://cdn-icons-png.flaticon.com/128/12003/12003919.png" loading="lazy" alt="acceptable " title="acceptable " width="40" height="40">
           <h3>Recommandation</h3>
+          </div>
           <p>Conseils personnalisés pour le choix des cultures, la fertilisation et l'amélioration de la productivité.</p>
         </li>
       </ul>
